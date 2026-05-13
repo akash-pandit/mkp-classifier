@@ -1,12 +1,17 @@
 [project]
-name = "bnfo-analysis-template"
+name = "mkp-classifier"
 version = "0.1.0"
-description = "My template for bioinformatics analyses in the forsberg lab"
+description = "LightGBM-based classifier for non-canonical MkPs"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "ipykernel>=7.1.0",
     "jupyter-core>=5.9.1",
     "jupyterlab>=4.5.2",
+    "lightgbm>=4.6.0",
     "pyrootutils>=1.0.4",
+    "scanpy>=1.12",
+    "scikit-learn>=1.8.0",
+    "scikit-misc>=0.5.2",
+    "xgboost>=3.2.0",
 ]

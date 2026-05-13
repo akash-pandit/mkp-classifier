@@ -20,8 +20,8 @@ Basic BASH shell proficiency is assumed.
 
 To clone (download) this repository's contents, navigate to your parent directory of choice and run:
 ```bash
-git clone https://github.com/akash-pandit/bnfo-analysis-template
-cd bnfo-analysis-template 
+git clone https://github.com/akash-pandit/mkp-classifier
+cd mkp-classifier
 ```
 
 To download all python dependencies and configure your environment, run:

@@ -1,8 +1,11 @@
 # tells git what files to ignore
 
-# data files
+
 data/*
 !data/README.md
-# prepend filename with ! to tell git to explicitly include it
+# include files with ! prepended
 
-# 
+# system files
+**.egg-info
+**__pycache__
+**.ipynb_checkpoints
