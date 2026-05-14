@@ -7,4 +7,5 @@ ROOT = pyrootutils.setup_root(
 )
 
 DATA    = ROOT / "data"
+MODELS  = ROOT / "models"
 FIGURES = ROOT / "figures"
